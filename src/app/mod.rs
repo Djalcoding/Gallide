@@ -112,7 +112,7 @@ impl App {
 
     pub fn is_selecting_directory(&self) -> bool {
         if let Some(entry) = self.selected_entry() {
-            matches!(entry.entry_type, EntryType::Folder)
+            matches!(entry.entry_type, EntryType::Folder | EntryType::SpecialSign)
         } else {
             false
         }
@@ -185,7 +185,6 @@ impl App {
             self.rebuild_directories(true);
         }
     }
-
 
     pub fn go_back_one_directory(&mut self) {
         let weak_parent = self.curr_node.read().parent.clone();
