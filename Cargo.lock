@@ -436,7 +436,7 @@ dependencies = [
 
 [[package]]
 name = "gallide-bin"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "crossterm",
  "djal_parser",
