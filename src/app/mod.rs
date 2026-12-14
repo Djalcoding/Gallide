@@ -150,6 +150,7 @@ impl App {
     }
     pub fn decrease_depth(&mut self) {
         if self.user_state.depth != 1 {
+            self.user_state.cursor = 0;
             self.user_state.depth -= 1;
         }
         self.rebuild_directories(false);
